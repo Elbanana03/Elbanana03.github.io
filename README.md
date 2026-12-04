@@ -1,16 +1,17 @@
-# Héctor Sotelo | Engineering portfolio
+# # Héctor Sotelo | Portafolio de ingeniería
 
-Publicación propuesta de tres demos estáticas con datos sintéticos. No incluye repositorios empresariales, bases originales ni archivos JOB reales. El portafolio describe los proyectos originales y diferencia las demostraciones de navegador.
+Portafolio de ingeniería de sistemas y desarrollo de software aplicado a la manufactura electrónica. Reúne tres demostraciones interactivas sobre validación de programas SMT, seguimiento de producción y comparación de revisiones.
 
-## Publicar el sitio principal
-1. Confirma que el usuario GitHub sea Elbanana03 y que tengas autorización para divulgar las descripciones profesionales.
-2. Crea un repositorio público llamado Elbanana03.github.io.
-3. Sube el contenido de esta carpeta (index.html, README.md y las tres carpetas), no el ZIP.
-4. Settings → Pages → Deploy from a branch → main → / (root) → Save.
-5. Verifica https://elbanana03.github.io/ antes de incluirlo en el CV.
+**[Abrir el portafolio interactivo](https://elbanana03.github.io/)**
 
-## Repositorios individuales
-Crea SMT-Validator, SMT-Dashboard y SMT-Revision-Intelligence. Sube el contenido de la carpeta correspondiente a cada repositorio y habilita Pages del mismo modo. La página principal incluye copias locales navegables de las tres demos; los repositorios independientes son opcionales.
+## Proyectos
 
-## Scope / Alcance
-Browser-only demos; no Python/FastAPI backend included. Ticket state is temporary. Revision demo compares synthetic snapshots, not proprietary binary JOB files. Do not upload any original corporate code or data without written authorization. No license for company material is implied.
+| Proyecto | Qué puedes probar |
+| --- | --- |
+| **SMT Validator** | Revisar materiales, coordenadas y rotaciones, e identificar discrepancias en datos de ejemplo. [Abrir demo](https://elbanana03.github.io/01_SMT_Validator/) |
+| **SMT Dashboard** | Explorar indicadores de capacidad, productividad y pérdidas, y probar un flujo de tickets. [Abrir demo](https://elbanana03.github.io/02_SMT_Dashboard/) |
+| **SMT Revision Intelligence** | Comparar dos revisiones de ejemplo y visualizar los cambios en un mapa de componentes. [Abrir demo](https://elbanana03.github.io/03_SMT_Revision_Intelligence/) |
+
+## Alcance de las demos
+
+Las tres demos se ejecutan en el navegador con datos sintéticos. El estado de los tickets es temporal y el comparador trabaja con revisiones de ejemplo. El sitio está construido con HTML, CSS y JavaScript y se sirve mediante GitHub Pages.
