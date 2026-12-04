@@ -21,3 +21,7 @@ Las tres demos se ejecutan en el navegador con datos sintéticos. El estado de l
 - **Diplomado en Administración de Proyectos Tecnológicos** — UMOV ACADEMY, 2026.[https://umov.mx/comunidad/halfonso.sotelo](https://umov.mx/comunidad/halfonso.sotelo)
 - **Diplomado en Transformación Digital** — UMOV ACADEMY, 2026. [https://umov.mx/comunidad/halfonso.sotelo](https://umov.mx/comunidad/halfonso.sotelo) 
 - - **Diplomado en Seguridad Informática** — UMOV ACADEMY, 2026. [https://umov.mx/comunidad/halfonso.sotelo](https://umov.mx/comunidad/halfonso.sotelo)
+- **Curador de Datos** — [Ver constancia (PDF)](./Curador%20de%20Datos.pdf)
+- **Python** — [Ver constancia (PDF)](./PYTHON%20HECTOR%20SOTELO.pdf)
+- **SQL** — [Ver constancia (PDF)](./SQL%20CERTIFICATE.pdf)
+- **Finder** — [Ver constancia (PDF)](./certificado-Finder.pdf)
