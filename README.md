@@ -15,3 +15,9 @@ Portafolio de ingeniería de sistemas y desarrollo de software aplicado a la man
 ## Alcance de las demos
 
 Las tres demos se ejecutan en el navegador con datos sintéticos. El estado de los tickets es temporal y el comparador trabaja con revisiones de ejemplo. El sitio está construido con HTML, CSS y JavaScript y se sirve mediante GitHub Pages.
+
+## Cursos y certificaciones
+
+- **Diplomado en Administración de Proyectos Tecnológicos** — UMOV ACADEMY, 2026.[https://umov.mx/comunidad/halfonso.sotelo](https://umov.mx/comunidad/halfonso.sotelo)
+- **Diplomado en Transformación Digital** — UMOV ACADEMY, 2026. [https://umov.mx/comunidad/halfonso.sotelo](https://umov.mx/comunidad/halfonso.sotelo) 
+- - **Diplomado en Seguridad Informática** — UMOV ACADEMY, 2026. [https://umov.mx/comunidad/halfonso.sotelo](https://umov.mx/comunidad/halfonso.sotelo)
